@@ -30,18 +30,18 @@
 <img src="assets/h-stats.svg" height="44" alt="GitHub stats" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=wmeenw&show_icons=true&title_color=ffa0e5&icon_color=c6f24e&text_color=fbeefa&ring_color=c6f24e&bg_color=140f18&border_radius=18&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=wmeenw&layout=compact&title_color=ffa0e5&text_color=fbeefa&bg_color=140f18&border_radius=18&hide_border=true&langs_count=6" alt="top langs" />
+  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=wmeenw&show_icons=true&title_color=ff5a5f&icon_color=dcff1f&text_color=f7f6f1&ring_color=dcff1f&bg_color=0b0b0b&border_radius=0&hide_border=true&count_private=true" alt="stats" />
+  <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=wmeenw&layout=compact&title_color=ff5a5f&text_color=f7f6f1&bg_color=0b0b0b&border_radius=0&hide_border=true&langs_count=6" alt="top langs" />
 </p>
 
-<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=wmeenw&bg_color=140f18&color=a593ac&title_color=ffa0e5&line=ffa0e5&point=c6f24e&area=true&area_color=ffa0e5&hide_border=true&radius=18" alt="activity graph" />
+<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=wmeenw&bg_color=0b0b0b&color=b3b1aa&title_color=ff5a5f&line=ff5a5f&point=dcff1f&area=true&area_color=ff5a5f&hide_border=true&radius=0" alt="activity graph" />
 
 <img src="assets/h-contacts.svg" height="44" alt="Contacts" />
 
 <p>
-  <a href="https://t.me/xz1y0w"><img src="https://img.shields.io/badge/Telegram-140f18?style=for-the-badge&logo=telegram&logoColor=c6f24e" alt="Telegram" /></a>
-  <a href="mailto:4mkomarova@mail.ru"><img src="https://img.shields.io/badge/Email-140f18?style=for-the-badge&logo=gmail&logoColor=ffa0e5" alt="Email" /></a>
-  <a href="https://instagram.com/wmeenw"><img src="https://img.shields.io/badge/Instagram-140f18?style=for-the-badge&logo=instagram&logoColor=c6f24e" alt="Instagram" /></a>
+  <a href="https://t.me/xz1y0w"><img src="https://img.shields.io/badge/Telegram-0b0b0b?style=for-the-badge&logo=telegram&logoColor=dcff1f" alt="Telegram" /></a>
+  <a href="mailto:4mkomarova@mail.ru"><img src="https://img.shields.io/badge/Email-0b0b0b?style=for-the-badge&logo=gmail&logoColor=ff5a5f" alt="Email" /></a>
+  <a href="https://instagram.com/wmeenw"><img src="https://img.shields.io/badge/Instagram-0b0b0b?style=for-the-badge&logo=instagram&logoColor=dcff1f" alt="Instagram" /></a>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
