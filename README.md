@@ -34,8 +34,6 @@
   <img height="170" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=wmeenw&layout=compact&title_color=ff5a5f&text_color=f7f6f1&bg_color=0b0b0b&border_radius=0&hide_border=true&langs_count=6" alt="top langs" />
 </p>
 
-<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=wmeenw&bg_color=0b0b0b&color=b3b1aa&title_color=ff5a5f&line=ff5a5f&point=dcff1f&area=true&area_color=ff5a5f&hide_border=true&radius=0" alt="activity graph" />
-
 <img src="assets/h-contacts.svg" height="44" alt="Contacts" />
 
 <p>
